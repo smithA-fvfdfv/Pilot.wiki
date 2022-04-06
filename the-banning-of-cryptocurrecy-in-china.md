@@ -1,0 +1,3 @@
+On 18 May 2021, China banned financial institutions and payment companies from being able to provide cryptocurrency transaction related services.[109] This led to a sharp fall in the price of the biggest proof of work cryptocurrencies. For instance, Bitcoin fell 31%, Ethereum fell 44%, Binance Coin fell 32% and Dogecoin fell 30%.[110] Proof of work mining was the next focus, with regulators in popular mining regions citing the use of electricity generated from highly polluting sources such as coal to create Bitcoin and Ethereum.[111]
+
+In September 2021, the Chinese government declared all cryptocurrency transactions of any kind illegal, completing its crackdown on crytocurrency.[26]
